@@ -1,116 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Record and Summarize App</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-        /* Style for links */
-        a {
-            color: #2563eb; /* A nice blue color */
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-        a:hover {
-            color: #1d4ed8;
-            text-decoration: underline;
-        }
-        /* Add some extra spacing for lists */
-        ul {
-            padding-left: 1.5rem;
-            list-style-type: disc;
-        }
-        li {
-            margin-bottom: 0.5rem;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Record &amp; Summarize (Naru Digital LLC)</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #818cf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+    }
+    h1 { margin: 0 0 6px; font-size: 32px; letter-spacing: -0.02em; }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p, li { color: var(--muted); font-size: 15px; }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: rgba(148, 163, 184, 0.14);
+      color: #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
 </head>
-<body class="bg-gray-50 text-gray-800">
-    <div class="container mx-auto max-w-3xl px-4 py-8 md:py-12">
-        <header class="mb-8">
-            <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-2">Privacy Policy</h1>
-            <p class="text-gray-600">For the Record and Summarize App</p>
-        </header>
+<body>
+  <div class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <strong>Record &amp; Summarize</strong> by Naru Digital LLC &bull; Last Updated: December 27, 2026
+      </div>
+    </header>
 
-        <main class="space-y-8">
-            <section>
-                <p class="text-sm text-gray-500">Last Updated: September 1, 2025</p>
-                <p class="mt-4">
-                    Welcome to the Record and Summarize App. We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and share your information when you use our application on any platform, including Android and iOS.
-                </p>
-            </section>
+    <main>
+      <p>
+        Record &amp; Summarize is built as a local-first, Bring-Your-Own-Key (BYOK) application across Windows, macOS, iOS, and Android. This Privacy Policy explains how your audio recordings, transcripts, summaries, and API credentials are handled.
+      </p>
 
-            <section>
-                <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b pb-2">Information We Collect</h2>
-                <p>
-                    We collect the following types of information to provide and improve our service:
-                </p>
-                <ul class="mt-4 space-y-2">
-                    <li>
-                        <strong>Account Information:</strong> When you create an account, we collect your email address. This is used for authentication and to identify you across different platforms.
-                    </li>
-                    <li>
-                        <strong>User Content:</strong> We process the audio you record and the text summaries generated from that audio.
-                    </li>
-                    <li>
-                        <strong>Transaction Information:</strong> If you subscribe to a premium plan, our payment processors will collect payment and billing information. We do not store your full credit card details.
-                    </li>
-                </ul>
-            </section>
+      <h2>1. No Account, No Developer Backend, Zero Telemetry</h2>
+      <p>
+        Record &amp; Summarize does <strong>not</strong> require user registration or login, does <strong>not</strong> operate a developer backend server that receives your recordings or summaries, and does <strong>not</strong> include third-party advertising, analytics, or tracking SDKs.
+      </p>
 
-            <section>
-                <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b pb-2">How We Use Third-Party Services</h2>
-                <p>
-                    Our app relies on specialized third-party services to function. Here’s how we use them and how your data is handled:
-                </p>
-                <ul class="mt-4 space-y-4">
-                    <li>
-                        <strong>Supabase (Backend and Authentication):</strong> We use Supabase to manage our backend infrastructure, including user authentication and database storage. Your user account information is managed through Supabase. You can review their privacy policy here: <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy Policy</a>.
-                    </li>
-                    <li>
-                        <strong>Google Gemini AI (Transcription and Summarization):</strong> To provide our core feature, your audio recordings are sent to Google's servers to be processed by the Gemini AI model. This is necessary for transcribing speech to text and generating summaries. Your use of these features is subject to Google's policies. You can learn more here: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://developers.google.com/terms" target="_blank" rel="noopener noreferrer">Google APIs Terms of Service</a>.
-                    </li>
-                    <li>
-                        <strong>RevenueCat & Stripe (Payment Processing):</strong> We use RevenueCat to manage in-app subscriptions on mobile platforms (iOS and Android) and Stripe for handling payments on other platforms. They handle your payment information securely. We do not have access to your full payment details.
-                        <ul class="mt-2 pl-4">
-                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a></li>
-                            <li><a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe Privacy Policy</a></li>
-                        </ul>
-                    </li>
-                </ul>
-            </section>
-            
-            <section>
-                <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b pb-2">Data Security</h2>
-                <p>
-                    We take reasonable measures to protect your information from unauthorized access or disclosure. However, no security system is impenetrable, and we cannot guarantee the absolute security of your data.
-                </p>
-            </section>
-            
-            <section>
-                <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b pb-2">Changes to This Policy</h2>
-                <p>
-                    We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy within the app and updating the "Last Updated" date at the top of this page.
-                </p>
-            </section>
+      <h2>2. Local On-Device Storage</h2>
+      <ul>
+        <li><strong>Audio &amp; Notes:</strong> Recorded audio chunks, imported audio files, cached transcripts, generated Markdown summaries, checklist states, and custom prompt templates are stored locally on your device in your operating system's standard application data directory.</li>
+        <li><strong>API Key Security:</strong> Your personal Google Gemini API key is stored encrypted locally on your device and is never transmitted to Naru Digital LLC.</li>
+      </ul>
 
-            <section>
-                <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b pb-2">Contact Us</h2>
-                <p>
-                    If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:contact@example.com">contact@example.com</a>.
-                </p>
-                <!-- Remember to replace the email address above with your actual contact email! -->
-            </section>
-        </main>
+      <h2>3. Direct-to-Google Gemini AI Processing</h2>
+      <p>
+        Transcription, summarization, title generation, and Ask AI follow-up questions are user-initiated features powered directly by Google's Gemini API using your own API key:
+      </p>
+      <ul>
+        <li>When you choose to transcribe or summarize a recording (or ask a question about a transcript), the app transmits the relevant audio or transcript directly from your device over HTTPS to Google's Gemini API (<code>generativelanguage.googleapis.com</code>) authenticated via the <code>x-goog-api-key</code> header.</li>
+        <li>For larger audio files (over 10 MB), the app uses Google's Gemini Files API for resumable upload and automatically requests deletion of the temporary uploaded file from Google once transcription completes.</li>
+        <li>Your use of the Gemini API is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Gemini API Additional Terms of Service</a>.</li>
+      </ul>
 
-        <footer class="text-center text-sm text-gray-500 mt-12">
-            <p>&copy; 2025 Record and Summarize App. All Rights Reserved.</p>
-        </footer>
-    </div>
+      <h2>4. Device Permissions</h2>
+      <ul>
+        <li><strong>Microphone:</strong> Used strictly when you actively record audio (including foreground/background recording on mobile so long meetings are not interrupted when the screen locks).</li>
+        <li><strong>Files / Storage:</strong> Used only when you explicitly import an existing audio file or export/share a recording, transcript, or summary.</li>
+      </ul>
+
+      <h2>5. Data Deletion &amp; Control</h2>
+      <p>
+        Because all recordings, summaries, transcripts, and settings live locally on your device, you have full control over your data. You can delete any individual recording inside the app, clear your stored Gemini API key in Settings, or delete all local app data at any time by uninstalling the application.
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as the app evolves. Any updates will be posted at this URL with a revised &ldquo;Last Updated&rdquo; date.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        Questions or privacy requests? Contact Naru Digital LLC at
+        <a href="mailto:support@narudigital.com">support@narudigital.com</a>
+        or visit <a href="https://narudigital.com/support/" target="_blank" rel="noopener noreferrer">narudigital.com/support</a>.
+      </p>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Naru Digital LLC. All rights reserved.</span>
+      <span><a href="https://narudigital.com/record-and-summarize/" target="_blank" rel="noopener noreferrer">Record &amp; Summarize</a></span>
+    </footer>
+  </div>
 </body>
 </html>
